@@ -205,7 +205,7 @@ npm run build
 
 ## License
 
-Proprietary - Testhouse Ltd.
+Proprietary - Sarveshwara Jayaraman and Testhouse Ltd.
 
 ## Support
 
